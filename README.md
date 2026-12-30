@@ -6,7 +6,7 @@ on AWT shim, so the game logic stays close to the original. The game draws on a
 
 ## Branches
 
-- `main`: the PC port only.
+- `main`: the PC port only. This branch is subject to change files and code for readability and improved architecture.
 - `original_decomp`: the original decompilation.
 
 ## Build and run
