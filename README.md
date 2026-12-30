@@ -4,6 +4,11 @@ A desktop port of the J2ME game BioShock 2D. The game code runs on a small MIDP
 on AWT shim, so the game logic stays close to the original. The game draws on a
 640x360 image and the window scales that image when you resize it.
 
+## Branches
+
+- `main`: the PC port only.
+- `original_decomp`: the original decompilation.
+
 ## Build and run
 
 You need Java 17 or newer.
