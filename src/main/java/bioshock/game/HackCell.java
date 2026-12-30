@@ -1,0 +1,28 @@
+package bioshock.game;
+
+public interface HackCell {
+    int VERTICAL = 0;
+    int HORIZONTAL = 1;
+    int ELBOW_LEFT_TOP = 2;
+    int ELBOW_LEFT_BOTTOM = 3;
+    int ELBOW_RIGHT_TOP = 4;
+    int ELBOW_RIGHT_BOTTOM = 5;
+    int VERTICAL_BONUS = 6;
+    int HORIZONTAL_BONUS = 7;
+    int VERTICAL_PENALTY = 8;
+    int HORIZONTAL_PENALTY = 9;
+    int BLOCKED_A = 10;
+    int BLOCKED_B = 11;
+    int HIDDEN_VERTICAL = 2000;
+    int HIDDEN_HORIZONTAL = 2001;
+    int HIDDEN_ELBOW_LEFT_TOP = 2002;
+    int HIDDEN_ELBOW_LEFT_BOTTOM = 2003;
+    int HIDDEN_ELBOW_RIGHT_TOP = 2004;
+    int HIDDEN_ELBOW_RIGHT_BOTTOM = 2005;
+    int HIDDEN_VERTICAL_BONUS = 2006;
+    int HIDDEN_HORIZONTAL_BONUS = 2007;
+    int HIDDEN_VERTICAL_PENALTY = 2008;
+    int HIDDEN_HORIZONTAL_PENALTY = 2009;
+    int HIDDEN_BLOCKED_A = 2010;
+    int HIDDEN_BLOCKED_B = 2011;
+}

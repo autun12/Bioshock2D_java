@@ -1,0 +1,10 @@
+.gradle/
+build/
+out/
+.idea/
+*.class
+*.iml
+src/main/resources/**
+!src/main/resources/
+!src/main/resources/.gitkeep
+bin/
